@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/jayt-21/dsa/tree/master/1406-stone-game-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/jayt-21/dsa/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jayt-21/dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayt-21/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [3467-transform-array-by-parity](https://github.com/jayt-21/dsa/tree/master/3467-transform-array-by-parity) |
 | [3483-unique-3-digit-even-numbers](https://github.com/jayt-21/dsa/tree/master/3483-unique-3-digit-even-numbers) |
 | [3693-climbing-stairs-ii](https://github.com/jayt-21/dsa/tree/master/3693-climbing-stairs-ii) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/jayt-21/dsa/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/jayt-21/dsa/tree/master/0074-search-a-2d-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayt-21/dsa/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
 |  |
 | ------- |
@@ -207,11 +209,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0337-house-robber-iii](https://github.com/jayt-21/dsa/tree/master/0337-house-robber-iii) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/jayt-21/dsa/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayt-21/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/jayt-21/dsa/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/jayt-21/dsa/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayt-21/dsa/tree/master/1992-find-all-groups-of-farmland) |
 ## Design
 |  |
 | ------- |
